@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Tasks</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+<div class="container">
+    <h2>Le tue tasks</h2>
+
+    <input id="taskText" type="text" placeholder="Nuova task">
+    <button onclick="addTask()">Aggiungi</button>
+
+    <ul id="taskList"></ul>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+</body>
+</html>
